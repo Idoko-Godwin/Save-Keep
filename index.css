@@ -1,0 +1,173 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  overflow-x: hidden;
+}
+
+.header {
+  background-color: #0000ff;
+  padding-top: 50px;
+  margin-top: -10px;
+  margin-left: -20px;
+  margin-right: -20px;
+}
+
+.header-text {
+  left: 30px;
+  top: -25px;
+  color: white;
+  font-family: Verdana, Geneva, Tahoma, sans-serif;
+  position: relative;
+
+  font-size: 3em;
+  text-align: center;
+}
+
+.container {
+  position: relative;
+  display: inline-block;
+  padding-top: 10px;
+  width: 100%;
+  height: auto;
+}
+
+.container img {
+  display: block;
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.container .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+
+.container .welcome-message {
+  position: absolute;
+  text-align: center;
+  align-items: center;
+  margin-top: -450px;
+  color: white;
+  font-size: 3em;
+  font-family: Tahoma;
+  z-index: 2;
+}
+
+.container .overlay {
+  z-index: 1;
+}
+
+.digital-photo {
+  color: rgb(246, 126, 126);
+  text-align: center;
+  font-size: 4.5em;
+  font-weight: 20px;
+  font-family: "Franklin Gothic Medium", "Arial Narrow", Arial, sans-serif;
+}
+
+.aim-section {
+  display: flex;
+  justify-content: center;
+  flex-direction: column;
+  padding-top: 20px;
+  padding-bottom: 30px;
+  text-align: center;
+}
+
+.aim-section p {
+  margin-bottom: -10px;
+  font-size: 2em;
+  font-weight: bold;
+  font-family: Tahoma, Geneva, Verdana, sans-serif;
+  color: #01012b;
+}
+
+.aim-section h2 {
+  margin-bottom: -9px;
+}
+
+.array-container {
+  padding: 20px;
+  margin-bottom: 30px;
+  text-align: center;
+}
+
+.array-container:last-child {
+  margin-bottom: 0;
+}
+
+.array-container h1 {
+  margin-bottom: -20px;
+  font-size: 50px;
+  padding-bottom: 15px;
+  color: #01012b;
+}
+
+.array-container h4 {
+  margin-bottom: 15px;
+  font-size: 20px;
+}
+
+.array-container p {
+  margin-top: -10px;
+  font-size: 20px;
+}
+
+.rating-container {
+  background-color: aliceblue;
+  box-shadow: 0 4px 10px rgba(0, 0, 0, 0.5);
+  padding-bottom: 20px;
+}
+
+.QR-code-background {
+  background-color: #0000ff;
+  margin-top: 30px;
+  box-shadow: 0 6px 15px rgba(0, 0, 0, 0.25);
+}
+
+.QR-code-background h1 {
+  color: whitesmoke;
+  font-family: Times, "Times New Roman", serif;
+  font-size: 25px;
+  text-align: center;
+  padding-top: 40px;
+}
+
+.QR-code-background h3 {
+  text-align: center;
+  margin-top: 15px;
+  color: whitesmoke;
+  font-size: 20px;
+}
+
+.QR-code-background p {
+  color: rgb(246, 126, 126);
+  text-align: center;
+  margin-top: 30px;
+}
+
+.howItWorks-btn {
+  font-size: 1em;
+  font-weight: 4em;
+  color: whitesmoke;
+  border: none;
+  background-color: #01012b;
+  padding: 15px;
+  display: flex;
+  margin: 10px auto;
+}
+
+.howItWorks-btn:hover {
+  border: none;
+  background-color: white;
+  color: #01012b;
+  transform: scale(1.05);
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
